@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+requests
+pandas
+pydantic
+duckduckgo-search
+pytest
+pypdf
+ddgs
