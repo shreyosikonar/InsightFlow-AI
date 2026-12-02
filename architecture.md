@@ -1,4 +1,7 @@
 
+# InsightFlow AI — System Architecture
+
+```mermaid
 flowchart TD
     A["User: Natural Language Goal"] --> B["Streamlit Interface: app.py"]
     B --> C["Agent Executor: executor.py"]
@@ -18,3 +21,4 @@ flowchart TD
     L --> M["Structured Report and Results"]
 
     M --> B
+```
